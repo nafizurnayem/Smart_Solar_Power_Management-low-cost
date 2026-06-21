@@ -154,4 +154,3 @@ This project demonstrates how one solar source can be managed so that:
 
 This repository is best understood as a prototype and demo platform for smart solar power sharing.
 
-It is suitable for GitHub documentation, project submission, and demonstration purposes.
