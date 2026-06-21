@@ -2,6 +2,10 @@
 
 ESP32-based low-cost solar energy management for controlled sharing of surplus power.
 
+## About
+
+This project helps manage a solar system where extra power is shared with others in a controlled way. A web app is used to set the usage rate, pricing, and limits so the system is easy to understand and manage.
+
 This project is built for a simple real-world case:
 
 - A solar system produces **2 kW**
